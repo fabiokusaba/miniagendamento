@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: miniagendamento
+  datasource:
+    url: jdbc:postgresql://localhost:5432/miniagendamento
+    username: postgres
+    password: password
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+    generate-ddl: true
+    hibernate:
+      ddl-auto: update
+    show-sql: true
